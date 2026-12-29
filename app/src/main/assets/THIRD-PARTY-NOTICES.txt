@@ -1,0 +1,8 @@
+Track Guard 0.2.0 beta includes:
+- Hammerhead karoo-ext 1.1.10 (Copyright SRAM LLC), Apache License 2.0, https://github.com/hammerheadnav/karoo-ext
+- Kotlin standard library 2.0.0 (JetBrains), Apache License 2.0, https://github.com/JetBrains/kotlin
+- kotlinx.serialization core/JSON 1.6.3 (JetBrains), Apache License 2.0, https://github.com/Kotlin/kotlinx.serialization
+- Timber 5.0.1 (Jake Wharton and contributors), Apache License 2.0, https://github.com/JakeWharton/timber
+- AndroidX annotations 1.8.2 (Android Open Source Project), Apache License 2.0, https://developer.android.com/jetpack/androidx/releases/annotation
+
+See the included Apache-2.0 license. Original SDK copyright notices are retained in the source archive.

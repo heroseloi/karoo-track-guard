@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Track Guard</string>
+    <color name="alert_background">#A82C20</color>
+    <color name="alert_text">#FFFFFF</color>
+</resources>

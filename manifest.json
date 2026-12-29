@@ -1,0 +1,11 @@
+{
+  "label": "Track Guard",
+  "packageName": "com.trackguard.karoo",
+  "latestApkUrl": "https://github.com/heroseloi/karoo-track-guard/releases/download/v0.2.0-beta/TrackGuard-0.2.0.apk",
+  "latestVersion": "0.2.0",
+  "latestVersionCode": 2,
+  "iconUrl": "https://raw.githubusercontent.com/heroseloi/karoo-track-guard/main/docs/icon.png",
+  "developer": "heroseloi",
+  "description": "Get a repeating sound alert when you leave a saved route. Choose the distance and repeat interval, then tap Mute Detour to silence an intentional diversion. Alerts resume when you rejoin. Karoo keeps control of navigation and rerouting. The optional floating button requires permission to display over other apps.",
+  "releaseNotes": "Beta for Karoo 3. Adds Mute Detour, automatic re-arming, a manual resume control and an on-screen button test. If you have the earlier development build, uninstall it before installing this separately signed release."
+}
