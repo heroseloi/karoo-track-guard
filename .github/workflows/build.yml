@@ -12,8 +12,8 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
-      - run: sdkmanager "platforms;android-34" "build-tools;34.0.0"
+      - name: Install Android 34 with the runner's SDK manager
+        run: '"$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-34" "build-tools;34.0.0"'
       - uses: gradle/actions/setup-gradle@v4
       - run: python3 tools/check_manifest.py
       - run: chmod +x gradlew && ./gradlew --no-daemon :app:testDebugUnitTest :app:assembleRelease
